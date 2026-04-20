@@ -1,0 +1,7 @@
+[
+  {"url": "https://ccr.example.com/title17/sec102", "reason": "TimeoutError: Page load exceeded 30000ms", "timestamp": "2026-04-16T12:00:00Z"},
+  {"url": "https://ccr.example.com/title5/sec10", "reason": "TimeoutError: Request timed out", "timestamp": "2026-04-16T12:01:00Z"},
+  {"url": "https://ccr.example.com/title5/sec11", "reason": "404 Not Found", "timestamp": "2026-04-16T12:02:00Z"},
+  {"url": "https://ccr.example.com/title5/sec12", "reason": "ParseError: Cannot find main content block", "timestamp": "2026-04-16T12:03:00Z"},
+  {"url": "https://ccr.example.com/title5/sec13", "reason": "Unknown Error connecting to proxy", "timestamp": "2026-04-16T12:04:00Z"}
+]

@@ -1,0 +1,7 @@
+[
+  {"url": "https://ccr.example.com/title17/sec100", "type": "section", "title_number": "17", "title_name": "Public Health"},
+  {"url": "https://ccr.example.com/title17/sec101", "type": "section", "title_number": "17", "title_name": "Public Health"},
+  {"url": "https://ccr.example.com/title17/sec102", "type": "section", "title_number": "17", "title_name": "Public Health"},
+  {"url": "https://ccr.example.com/title3/sec200", "type": "section", "title_number": "3", "title_name": "Food and Agriculture"},
+  {"url": "https://ccr.example.com/title3/sec201", "type": "section", "title_number": "3", "title_name": "Food and Agriculture"}
+]
